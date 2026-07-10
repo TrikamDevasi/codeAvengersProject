@@ -1,0 +1,92 @@
+/* Custom Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-serif: 'Lora', Georgia, serif;
+
+  --color-bg-base: var(--theme-bg);
+  --color-bg-surface: var(--theme-surface);
+  --color-bg-alt: var(--theme-surface-alt);
+  
+  --color-text-main: var(--theme-text);
+  --color-text-muted: var(--theme-text-muted);
+  --color-text-soft: var(--theme-text-soft);
+  
+  --color-border-main: var(--theme-border);
+  --color-border-soft: var(--theme-border-soft);
+  
+  --color-brand: var(--theme-brand);
+  --color-brand-hover: var(--theme-brand-hover);
+  --color-brand-light: var(--theme-brand-light);
+  
+  --color-ink: var(--theme-ink);
+  --color-success: #15803D;
+
+  --shadow-neo-sm: 2px 2px 0px 0px var(--theme-ink);
+  --shadow-neo-md: 4px 4px 0px 0px var(--theme-ink);
+  
+  --radius-xl: 20px;
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+}
+
+:root {
+  /* Light Theme */
+  --theme-bg: #FAF9F6;
+  --theme-surface: #FFFFFF;
+  --theme-surface-alt: #FCFBF9;
+  --theme-text: #1C1917;
+  --theme-text-muted: #78716C;
+  --theme-text-soft: #A8A29E;
+  --theme-border: #E7E5E4;
+  --theme-border-soft: #F5F5F3;
+  --theme-brand: #B2533E;
+  --theme-brand-hover: #984330;
+  --theme-brand-light: rgba(178, 83, 62, 0.08);
+  --theme-ink: #1C1917;
+
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.dark {
+  /* Dark Theme - Premium Graphite/Stone */
+  --theme-bg: #0C0A09;
+  --theme-surface: #1C1917;
+  --theme-surface-alt: #161412;
+  --theme-text: #F5F5F4;
+  --theme-text-muted: #A8A29E;
+  --theme-text-soft: #57534E;
+  --theme-border: #292524;
+  --theme-border-soft: #1C1917;
+  --theme-brand: #D97757;
+  --theme-brand-hover: #E28D70;
+  --theme-brand-light: rgba(217, 119, 87, 0.12);
+  --theme-ink: #000000;
+
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+}
+
+body {
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Base styles and transitions */
+* {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
+
+input::placeholder {
+  color: var(--color-secondary-text);
+}

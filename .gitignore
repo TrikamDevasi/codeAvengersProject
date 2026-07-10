@@ -38,3 +38,16 @@ pnpm-debug.log*
 
 # TypeScript
 *.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+.eggs/
+
+# Legacy (can be deleted once dev server is stopped)
+frontend/

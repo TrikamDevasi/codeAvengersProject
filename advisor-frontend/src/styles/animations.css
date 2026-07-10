@@ -1,0 +1,57 @@
+/* animations.css */
+/* Reusable keyframe animations and transition utilities */
+
+/* Fade in */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Fade in + slide up */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Fade in + slide down */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Scale pop */
+@keyframes scalePop {
+  0%   { transform: scale(0.9); opacity: 0; }
+  70%  { transform: scale(1.03); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* Pulse ring for voice/recording indicator */
+@keyframes pulseRing {
+  0%   { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.5); }
+  70%  { box-shadow: 0 0 0 12px rgba(99, 102, 241, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0); }
+}
+
+/* Spinner */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Typing dots */
+@keyframes typingDot {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+  30%           { transform: translateY(-6px); opacity: 1; }
+}
+
+/* Utility classes */
+.animate-fade-in       { animation: fadeIn    0.3s ease both; }
+.animate-fade-in-up    { animation: fadeInUp  0.4s ease both; }
+.animate-fade-in-down  { animation: fadeInDown 0.4s ease both; }
+.animate-scale-pop     { animation: scalePop  0.3s ease both; }
+.animate-pulse-ring    { animation: pulseRing 1.5s infinite; }
+.animate-spin          { animation: spin      0.8s linear infinite; }
+
+.transition-base {
+  transition: all 0.2s ease;
+}

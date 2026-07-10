@@ -1,0 +1,20 @@
+# opencode ignore file — prevents the AI agent from reading/editing these paths
+# Syntax: same as .gitignore
+
+# Never touch installed dependencies
+node_modules/
+**/node_modules/
+
+# Build artifacts
+dist/
+dist-ssr/
+build/
+.vite/
+
+# Generated / lock files
+package-lock.json
+*.tsbuildinfo
+
+# Binary / compiled native modules
+**/*.node
+**/*.exe
